@@ -1,0 +1,26 @@
+{
+  "name": "spectare-audit",
+  "version": "0.1.0",
+  "description": "Structural code analysis with cascade risk scoring. 14 languages. Import graph. Gateway nodes. Architectural archetypes.",
+  "main": "src/code-analysis/index.ts",
+  "scripts": {
+    "audit": "tsx scripts/audit.ts",
+    "build": "tsc",
+    "test": "echo \"Tests pending\" && exit 0"
+  },
+  "keywords": [
+    "code-audit",
+    "static-analysis",
+    "import-graph",
+    "cascade-risk",
+    "architecture",
+    "structural-analysis",
+    "polyglot"
+  ],
+  "author": "Spectare",
+  "license": "MIT",
+  "dependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
